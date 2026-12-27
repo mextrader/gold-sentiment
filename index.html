@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1017">
+  <meta name="description" content="Gold Sentiment: contexto macroeconómico y sentimiento intradía de XAUUSD.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>Gold Sentiment</title>
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="mark">Au</span><div><b>GOLD SENTIMENT</b><small>MACROECONOMIC INTELLIGENCE</small></div></div>
+    <span class="pill">V1 · PROTOTIPO</span>
+  </header>
+
+  <main>
+    <section class="view active" id="home">
+      <div class="eyebrow">INSTRUMENTO</div>
+      <h1>XAUUSD</h1>
+      <p class="muted">Contexto mundial · Horizonte intradía</p>
+
+      <article class="hero card">
+        <div class="eyebrow">GOLD SENTIMENT INDEX</div>
+        <div class="score">—</div>
+        <div class="status">SIN ANÁLISIS</div>
+        <p class="muted center">El índice aparecerá cuando conectemos las fuentes de datos.</p>
+        <div class="scale"><span></span><span></span><span></span></div>
+        <div class="scale-labels"><span>-100 bajista</span><span>0 neutral</span><span>+100 alcista</span></div>
+      </article>
+
+      <button class="primary" id="analyze">↻ &nbsp; INICIAR ANÁLISIS</button>
+      <p class="tiny center" id="message">La consulta de fuentes reales todavía no está habilitada.</p>
+
+      <div class="section-head"><h2>Estado de los factores</h2><a href="#" data-view="factors">Ver todos</a></div>
+      <div class="grid two">
+        <div class="mini card"><span class="dot gray"></span><b>Datos macro</b><small>Pendiente de conexión</small></div>
+        <div class="mini card"><span class="dot gray"></span><b>Noticias</b><small>Pendiente de conexión</small></div>
+      </div>
+      <article class="notice card"><b>Importante</b><p>Esta versión es una maqueta de interfaz. No genera recomendaciones, señales ni puntuaciones ficticias.</p></article>
+    </section>
+
+    <section class="view" id="factors">
+      <div class="eyebrow">MOTOR DE ANÁLISIS</div><h1>Los 10 factores</h1>
+      <p class="muted">Cada factor tendrá puntuación, confianza, antigüedad y fuente.</p>
+      <div id="factor-list" class="stack"></div>
+    </section>
+
+    <section class="view" id="news">
+      <div class="eyebrow">CONTEXTO MUNDIAL</div><h1>Noticias relevantes</h1>
+      <article class="card empty"><div class="empty-icon">◎</div><b>Feed pendiente de conexión</b><p class="muted">Aquí aparecerán acontecimientos económicos y geopolíticos, su fuente, hora de publicación y posible impacto en el oro.</p></article>
+    </section>
+
+    <section class="view" id="history">
+      <div class="eyebrow">SEGUIMIENTO</div><h1>Historial</h1>
+      <article class="card empty"><div class="empty-icon">◷</div><b>Aún no hay análisis guardados</b><p class="muted">Guardaremos cada lectura con fecha, hora, datos utilizados y versión del algoritmo para poder medir su utilidad.</p></article>
+    </section>
+  </main>
+
+  <nav class="bottom">
+    <button class="nav active" data-view="home"><span>⌂</span>Inicio</button>
+    <button class="nav" data-view="factors"><span>▦</span>Factores</button>
+    <button class="nav" data-view="news"><span>▤</span>Noticias</button>
+    <button class="nav" data-view="history"><span>◷</span>Historial</button>
+  </nav>
+  <script src="app.js"></script>
+</body>
+</html>
